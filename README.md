@@ -14,8 +14,6 @@ My favourite part of programming is solving complex problems and seeing projects
 
 I'm currently working on my own projects, continuing to expand my skills and looking for my next remote opportunity as a full-stack developer.
 
-<br />
-
 <h2>
   <img src="./assets/tech-stack.svg" alt="Tech stack" />
 </h2>
