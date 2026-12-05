@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/header.png" alt="Mireia Gonzalez - Full-Stack Software Developer" width="100%" />
+</p>
 
 <!--
 **MireiaGonzalez/MireiaGonzalez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
