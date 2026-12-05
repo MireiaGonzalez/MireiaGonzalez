@@ -12,6 +12,30 @@ My favourite part of programming is solving complex problems and seeing projects
 
 I'm currently working on my own projects, continuing to expand my skills and looking for my next remote opportunity as a full-stack developer.
 
+<br />
+
+## Tech stack
+
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=react,ts,js,html,css&theme=light)](https://skillicons.dev)
+
+### Backend
+[![Backend](https://skillicons.dev/icons?i=java,spring,py,flask&theme=light)](https://skillicons.dev)
+
+### Databases
+[![Databases](https://skillicons.dev/icons?i=postgres&theme=light)](https://skillicons.dev)
+
+### Testing
+React Testing Library · JUnit · Mockito · TDD
+
+### Version control
+[![Version Control](https://skillicons.dev/icons?i=git,github,gitlab&theme=light)](https://skillicons.dev)
+
+### Development practices
+Clean Code · Design Patterns · Debugging · Agile · Scrum · Kanban · UI/UX principles
+
+
+
 
 <!--
 **MireiaGonzalez/MireiaGonzalez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
