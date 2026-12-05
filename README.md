@@ -2,7 +2,9 @@
   <img src="./assets/header.png" alt="Mireia Gonzalez - Full-Stack Software Developer" width="100%" />
 </p>
 
-## About me
+<h2>
+  <img src="./assets/about-me.svg" alt="About me" />
+</h2>
 
 I'm a full-stack developer from Spain with two years of professional experience working with React, TypeScript, Java and Spring Boot. I worked at a startup where I was the main developer of a commercial housekeeping management application for hotels. My responsibilities included both frontend and backend development, as well as testing with React Testing Library, JUnit and Mockito.
 
@@ -14,7 +16,9 @@ I'm currently working on my own projects, continuing to expand my skills and loo
 
 <br />
 
-## Tech stack
+<h2>
+  <img src="./assets/tech-stack.svg" alt="Tech stack" />
+</h2>
 
 ### Frontend
 [![Frontend](https://skillicons.dev/icons?i=react,ts,js,html,css&theme=light)](https://skillicons.dev)
